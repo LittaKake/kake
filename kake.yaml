@@ -4,11 +4,3 @@ metadata:
   name: foo
 data:
   foo: bar
----
-apiVersion: v1
-data:
-  foo: baz
-kind: ConfigMap
-metadata:
-  name: bar
-  namespace: kake
