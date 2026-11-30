@@ -1,7 +1,17 @@
 apiVersion: v1
 kind: ConfigMap
 metadata:
-  name: stuff
+  name: foo
 data:
   foo: bar
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: bar
+  annotations:
+    argocd.argoproj.io/sync-options: Prune=false
+data:
+  foo: baz
+
 
