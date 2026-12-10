@@ -3,4 +3,4 @@ kind: ConfigMap
 metadata:
   name: foo
 data:
-  foo: baz
+  foo: bar
